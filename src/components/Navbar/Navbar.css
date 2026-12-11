@@ -1,0 +1,117 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5rem;
+    position: relative;
+}
+.logo {
+    width: 8rem;
+}
+.menu {
+    display: flex;
+}
+ul li {
+    list-style: none;
+    
+}
+ul li a{
+    text-decoration: none;
+    display: block; /* important */
+    color: black;
+    padding: 0.5rem;
+    margin: 0 0.5rem;
+    border-radius: 0.5rem;
+}
+ul li a:not(.active):hover{
+    background-color: #FFD166;
+}
+ul .active {
+    border-bottom:2px solid #FFD166;
+    border-radius: 0;
+}
+.contactUs {
+    border-radius: 100px;
+    padding: 16px 32px;
+    font-weight: 700;
+    border: none;
+    background-color: #FFD166;
+    box-shadow: 0 3px 8px #F4C542;
+    font-size: 14px;
+    color: #26102E;
+    transition: transform 0.3s ease;
+}
+.contactUs:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+.bars{
+    display: none;
+    font-size: 25px;
+    background-color: #26102E;
+    border: #26102E 1px solid;
+    color: white;
+    position: absolute;
+    right: 40px;
+    top: 34px;
+}
+.hidden{
+    display: none;
+}
+
+@media (max-width: 780px) {
+    nav {
+        padding: 0 2rem;
+    }
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-wrap: wrap;
+        padding: 1rem 2rem;
+    }
+
+    .bars {
+        display: block;
+        position: static;      /* no more right/top numbers */
+        background: none;
+        border: none;
+        color: #26102E;
+        cursor: pointer;
+    }
+
+    /* closed: hide the menu and button */
+    .menu,
+    .contactUs {
+        display: none;
+    }
+
+    /* open: dark background, everything stacked */
+    nav.open {
+        background-color: #26102E;
+    }
+    nav.open .bars {
+        color: white;
+    }
+    nav.open .menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;           /* forces it onto a new line */
+        text-align: center;
+        margin-top: 1rem;
+    }
+    nav.open .menu a {
+        color: white;
+    }
+    nav.open .menu a:not(.active):hover {
+        color: #26102E;
+    }
+    nav.open .active {
+        color: #FFD166;
+    }
+    nav.open .contactUs {
+        display: block;
+        width: 100%;
+        margin: 1rem 0;
+    }
+}

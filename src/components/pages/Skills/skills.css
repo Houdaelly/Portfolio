@@ -1,0 +1,147 @@
+.sC {
+  padding: 0 5rem;
+}
+
+.sC .section-title{
+    margin-bottom: 0;
+}
+.skillsContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 2rem;
+}
+
+/* ===== Titles ===== */
+.skillsTitles > div {
+  padding: 1.2rem;
+  cursor: pointer;
+}
+
+.skillTitle {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #707070;
+  transition: color 0.25s ease;
+}
+
+.skillsTitles > div:hover .skillTitle {
+  color: #1a1a1a;
+}
+
+/* Active title = the one showing its description */
+.skillsTitles > div:has(.skillText) .skillTitle {
+  color: #111;
+}
+
+/* Yellow bar under the active title */
+.skillsTitles > div:has(.skillText) .skillTitle::after {
+  content: "";
+  display: block;
+  height: 8px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background: #f5c518;
+}
+
+.skillText {
+  margin: 18px 0 0;
+  max-width: 420px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #555;
+  animation: fadeIn 0.35s ease;
+}
+
+.sC hr {
+  border: none;
+  border-top: 1px solid #e8e8e8;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Circle ===== */
+.skillCircle {
+  width: 36rem;
+  height: 30rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #fdd166;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder {
+  font-size: 1.3rem;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.skillsList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 3rem;
+}
+
+.skillsList span {
+  padding: 0.7rem 1.6rem;
+  border-radius: 13px;
+  background: white;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+/* ===== Responsive: no circle ===== */
+@media (max-width: 1000px) {
+  .sC {
+    padding: 0 2rem;
+  }
+
+  .skillsContent {
+    flex-direction: column;
+  }
+
+  .skillsTitles,
+  .skillCircle {
+    width: 100%;
+  }
+
+  .skillCircle {
+    height: auto;
+    border-radius: 0;
+    background: none;
+  }
+
+  .skillsList {
+    padding: 1rem 0;
+  }
+  .skillsList span {
+    background-color: #26102E;
+    color: white;
+  }
+}
+
+@media (max-width: 600px) {
+  .skillTitle {
+    font-size: 1.7rem;
+  }
+
+  .skillsList span {
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+  }
+}

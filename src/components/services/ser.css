@@ -1,0 +1,75 @@
+.services{
+    padding: 1rem 5rem;
+}
+.section-title{
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-bottom: 40px;
+    margin-top: 80px;
+}
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0 2rem;
+}
+
+.yellow {
+    flex: 1 1 18rem;
+    min-height: 15rem;
+    background-color: #ffd166;
+    border-radius: 35px;
+    padding: 2.5rem 2.5rem 5rem;
+    position: relative;
+}
+.yellow h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.1rem;
+}
+.yellowText p{
+    font-size: 16px;
+    text-transform: capitalize;
+    line-height: 1.8;
+}
+.yellowText .right{
+
+    font-weight: 500;
+    background-color: white;
+    padding: 13px;
+    border-radius: 50%;
+position: absolute;
+    right: 30px;
+    bottom: 30px;
+}
+.yellowText .right:hover{
+    background-color: #210B2C;
+    color: white;
+    cursor: pointer;
+}
+@media (max-width: 780px) {
+    .services {
+        padding: 1rem 2rem;
+    }
+    .section-title {
+        margin-top: 50px;
+    }
+    .boxes {
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .services {
+        padding: 1rem;
+    }
+    .section-title {
+        font-size: 1.3rem;
+        margin-top: 40px;
+    }
+    .yellow {
+        padding: 2rem 1.5rem 4.5rem;
+    }
+}

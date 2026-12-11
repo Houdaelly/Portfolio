@@ -1,0 +1,190 @@
+.pC {
+  padding: 2rem 5rem 3rem;
+  margin-top: 0;
+  background-color: #f7f4f9;
+  min-height: 100vh;
+}
+
+.pC .heroProject {
+  background-color: #26102E;
+  color: #f5eff8;
+  padding: 1.5rem 2rem;
+  border-radius: 20px;
+  margin-bottom: 1.8rem;
+}
+
+.pC .section-title {
+  margin: 0 0 0.6rem;
+}
+
+.pC .def {
+  color: #d9cde2;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pC .search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.pC .searchBar {
+  width: 50rem;
+  max-width: 100%;
+  background-color: #fbf9fc;
+  height: 2.2rem;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  
+  padding: 1rem;
+  color: #26102E;
+}
+
+.pC .searchBtn {
+  width: fit-content;
+  padding: 8px 20px;
+  background-color: #FDD166;
+  color: #26102E;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pC .searchBtn:hover {
+  background-color: #d1a939;
+  color: #fbf9fc;
+}
+
+.selectionBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.selectionBar span {
+  border: solid 1.5px #d6cddd;
+  border-radius: 20px;
+  padding: 0.3rem 0.9rem;
+  cursor: pointer;
+  color: #26102E;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.selectionBar span:not(.active):hover {
+  background-color: #ece5f1;
+}
+
+.selectionBar .active {
+  background-color: #26102E;
+  color: #fbf9fc;
+  border: solid 1.5px #26102E;
+}
+
+.pC .all {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.pC .projectCard {
+  background-color: #fdfcfe;
+  border: 1px solid #ebe5ef;
+  border-radius: 18px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  box-shadow: 0 8px 18px rgba(74, 53, 87, 0.12);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.pC .projectCard:hover{
+  box-shadow: 0 8px 18px rgba(74, 53, 87, 0.25);
+}
+
+.pC .projectCard img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1.5px solid #d5d5d5;
+}
+
+.pC .projectCard > span {
+  width: fit-content;
+  background-color: #efe8f4;
+  color: #6b4f7d;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+}
+
+.pC .projectCard h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #26102E;
+  text-transform: capitalize;
+}
+
+.pC .projectCard p {
+  margin: 0;
+  color: #7a7283;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.pC .tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.pC .tools span {
+  border: 1.5px solid #e0d8e6;
+  border-radius: 20px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.7rem;
+  color: #26102E;
+  background-color: #D9D9D9;
+  font-weight: 700;
+}
+
+
+@media (max-width: 700px) {
+  .pC {
+    padding: 1.5rem 1rem 2rem;
+  }
+  
+}
+.pdInfo ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pdInfo li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.pdRole::before {
+  content: "— ";
+}
+
+.pdRole {
+  color: #7a7283;
+  font-size: 0.9rem;
+}

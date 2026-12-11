@@ -1,0 +1,71 @@
+.skills {
+  padding: 1rem 5rem;
+}
+
+.circles {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.circle {
+  border: 1px solid rgb(9, 9, 9);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.circle-container span {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* "More" link: remove default link styling */
+.circle-container.sel {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sel:hover {
+  cursor: pointer;
+}
+
+/* whole circle changes on hover */
+.sel:hover .circle {
+  color: white;
+  background-color: #210B2C;
+}
+
+@media (max-width: 780px) {
+  .skills {
+    padding: 1rem 2rem;
+  }
+  .section-title {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills {
+    padding: 1rem;
+  }
+  .section-title {
+    font-size: 1.3rem;
+    margin-top: 40px;
+  }
+  .circle {
+    width: 80px;
+    height: 80px;
+  }
+}

@@ -1,0 +1,168 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 3% 5%;
+  background-color: #d9d9d9;
+  border-radius:0 0 80% 20%;
+}
+
+.purple {
+  flex: 1;
+}
+
+.purple h1 {
+  font-size: clamp(2rem, 2vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+.purple p{
+    max-width: 30rem;
+}
+
+.laptop {
+  width: 30%;
+  height: auto;
+}
+
+.button{
+    text-decoration: none;
+    color: #26102E;
+}
+
+.white{
+    display: flex;
+    padding:0 5%;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+.white .buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.white .button{
+    width: clamp(5rem, 50vw, 12rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 2px solid #26102E;
+    height: 3rem;
+}
+.white .button.fill{
+    background-color: #FDD166;
+    border: none;
+  
+}
+.white p{
+    max-width: 25rem;
+}
+.about .container{
+    padding: 2rem 5rem;
+}
+
+.education .card{
+  display: flex;
+  border: 2.1px solid #d9d9d9;
+  border-radius: 15px 80px 15px 15px;
+  padding: 1rem;
+  gap: 5rem;
+  margin-top: 2rem;
+}
+.education .card p{
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+.education .educationDetails{
+  line-height: 1.8rem;
+}
+
+.education .card .year{
+  font-weight: bold;
+}
+
+.touchText{
+  margin-top: 1rem;
+  color: #292929;
+}
+input, textarea{
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  width: 100%;
+  max-width: 70rem;
+}
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+.name{
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 70rem;
+}
+textarea{
+  resize: none;
+  height: 9rem;
+  margin-top: 1rem;
+}
+.submit{
+  width: 100%;
+  max-width: 70rem;
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: none;
+  background-color: #FDD166;
+  font-weight: bold;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .laptop {
+    width: 70%;
+  }
+  .button{
+    width: 150px;
+  }
+  .white{
+    flex-direction: column;
+    text-align: center;
+  }
+  .education .card{
+    gap: 1rem;
+    flex-direction: column;
+    padding: 1rem 2rem;
+  }
+ .about .container{
+    padding: 2rem 1rem;
+  }
+
+  input, textarea{
+    width: 90%;
+  }
+  .name{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .submit{
+    width: 90%;
+  }
+}
